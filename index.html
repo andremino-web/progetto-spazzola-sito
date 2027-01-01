@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blowout Boost – Spazzola Termica Ionica 1.5"</title>
+<meta name="description" content="Pagina demo di un sito prodotto: spazzola termica ionica 1.5 pollici, offerta di prova $37 invece di $69,99.">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#18181b;background:#fffdfb;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.bar{background:#18181b;color:#fff;text-align:center;padding:9px 14px;font-size:13px;letter-spacing:.2px}
+.bar b{color:#fbbf24}
+header{padding:16px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:800;font-size:18px;letter-spacing:-.4px}
+.logo span{color:#e11d48}
+.nav a{color:#52525b;text-decoration:none;font-size:14px}
+.nav .cta{background:#e11d48;color:#fff;padding:9px 16px;border-radius:999px;font-weight:700}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:26px 0 40px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#be123c;background:#fff1f2;padding:5px 10px;border-radius:999px}
+h1{font-size:48px;line-height:1.05;letter-spacing:-1.6px;margin:14px 0}
+h1 em{font-style:normal;color:#e11d48}
+.lead{font-size:18px;color:#52525b;margin:0 0 20px;max-width:44ch}
+.checks{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:8px;font-size:15px}
+.checks li::before{content:"✓";color:#059669;font-weight:800;margin-right:9px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-block;background:#e11d48;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:12px;box-shadow:0 10px 24px rgba(225,29,72,.25)}
+.btn.ghost{background:#fff;color:#18181b;border:1px solid #e4e4e7;box-shadow:none}
+.trust{font-size:12.5px;color:#71717a;margin-top:14px}
+.product{position:relative;background:radial-gradient(circle at 30% 25%,#fff1f2,#ffe4e6 45%,#fecdd3);border-radius:28px;padding:34px;min-height:420px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.product svg{width:88%;height:auto;filter:drop-shadow(0 22px 30px rgba(190,18,60,.22))}
+.badge{position:absolute;top:18px;right:18px;background:#18181b;color:#fff;font-weight:800;font-size:13px;padding:8px 12px;border-radius:999px}
+.badge2{position:absolute;bottom:18px;left:18px;background:#fff;border:1px solid #fecdd3;color:#9f1239;font-weight:700;font-size:12px;padding:7px 11px;border-radius:999px}
+.logos{border-top:1px solid #f4f4f5;border-bottom:1px solid #f4f4f5;padding:16px 0;color:#a1a1aa;font-size:13px;display:flex;gap:26px;flex-wrap:wrap;justify-content:center}
+.logos b{color:#52525b;letter-spacing:.06em}
+section{padding:56px 0}
+h2{font-size:32px;letter-spacing:-.9px;margin:0 0 10px}
+.sub{color:#52525b;margin:0 0 28px;max-width:60ch}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.feat{background:#fff;border:1px solid #f4f4f5;border-radius:18px;padding:22px}
+.feat .ico{width:42px;height:42px;border-radius:12px;background:#fff1f2;color:#e11d48;display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:12px}
+.feat h3{margin:0 0 6px;font-size:17px}
+.feat p{margin:0;font-size:14px;color:#52525b}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;counter-reset:s}
+.step{padding:22px;border-radius:18px;background:#fafafa;border:1px solid #f4f4f5}
+.step b{display:inline-flex;width:28px;height:28px;border-radius:50%;background:#18181b;color:#fff;align-items:center;justify-content:center;font-size:13px;margin-bottom:10px}
+.step h3{margin:0 0 6px;font-size:16px}
+.step p{margin:0;font-size:14px;color:#52525b}
+.offer{background:#18181b;color:#fff;border-radius:28px;padding:34px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.offer h2{color:#fff;margin-bottom:6px}
+.offer p{color:#a1a1aa;margin:0 0 18px;font-size:14.5px}
+.timer{display:flex;gap:10px;margin:16px 0 6px}
+.tbox{background:#27272a;border:1px solid #3f3f46;border-radius:12px;padding:10px 0;min-width:68px;text-align:center}
+.tbox b{display:block;font-size:26px;font-variant-numeric:tabular-nums;line-height:1.1}
+.tbox span{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#a1a1aa}
+.timer-note{font-size:12px;color:#a1a1aa;margin:0 0 16px}
+.pricecard{background:#fff;color:#18181b;border-radius:20px;padding:26px;text-align:center}
+.pricecard .old{color:#a1a1aa;text-decoration:line-through;font-size:18px}
+.pricecard .now{font-size:56px;font-weight:800;letter-spacing:-2px;line-height:1.05;margin:4px 0}
+.pricecard .now small{font-size:15px;font-weight:600;color:#71717a;letter-spacing:0}
+.pricecard .save{display:inline-block;background:#dcfce7;color:#166534;font-weight:700;font-size:12.5px;padding:4px 10px;border-radius:999px;margin-bottom:14px}
+.pricecard .btn{display:block;width:100%;margin-top:14px}
+.pricecard .fine{font-size:11.5px;color:#a1a1aa;margin:10px 0 0}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.quote{background:#fff;border:1px solid #f4f4f5;border-radius:18px;padding:20px}
+.stars{color:#f59e0b;letter-spacing:2px;font-size:13px}
+.quote p{font-size:14px;margin:8px 0 10px}
+.quote b{font-size:12.5px;color:#71717a;font-weight:600}
+.faq{max-width:760px}
+details{border-bottom:1px solid #f4f4f5;padding:15px 0}
+summary{cursor:pointer;font-weight:600;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:#a1a1aa;font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:#52525b;font-size:14.5px;margin:10px 0 0}
+footer{border-top:1px solid #f4f4f5;padding:26px 0 36px;font-size:12.5px;color:#a1a1aa;text-align:center}
+footer p{margin:6px 0}
+.sticky{display:none}
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:20px}
+  h1{font-size:36px}
+  .offer{grid-template-columns:1fr}
+  .nav a:not(.cta){display:none}
+  .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #e4e4e7;padding:10px 16px;align-items:center;justify-content:space-between;gap:12px;z-index:9;box-shadow:0 -8px 24px rgba(0,0,0,.07)}
+  .sticky b{font-size:18px}
+  .sticky .btn{padding:11px 16px}
+  body{padding-bottom:68px}
+}
+</style>
+</head>
+<body>
+<div class="bar">Offerta di prova: <b>−47%</b> solo per poche ore · codice <b>SPAZZOLA</b></div>
+<header class="wrap"><div class="nav">
+  <div class="logo">Blowout<span>Boost</span></div>
+  <a href="#come">Come funziona</a>
+  <a href="#recensioni">Recensioni</a>
+  <a href="#faq">FAQ</a>
+  <a class="cta" href="#offerta">Prendi la tua</a>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <span class="eyebrow">Spazzola termica ionica 1,5"</span>
+      <h1>Il blowout da salone, <em>in 5 minuti</em>.</h1>
+      <p class="lead">Volume, piega morbida e luminosità senza phon e senza piastre. Una sola passata, anche su capelli asciutti da giorni.</p>
+      <ul class="checks">
+        <li>Riscaldamento in 30 secondi, 6 livelli di temperatura</li>
+        <li>Ioni negativi: meno crespo, più lucidità</li>
+        <li>Doppia tensione 100–240V, adatta anche in viaggio</li>
+        <li>Guanto termoresistente incluso</li>
+      </ul>
+      <div class="ctas">
+        <a class="btn" href="#offerta">Vedi l'offerta · $37</a>
+        <a class="btn ghost" href="#come">Come si usa</a>
+      </div>
+      <div class="trust">Spedizione tracciata · Reso 30 giorni · Pagamento sicuro</div>
+    </div>
+    <div class="product">
+      <span class="badge">−47%</span>
+      <span class="badge2">1.5" · Ionic</span>
+      <svg viewBox="0 0 420 420" role="img" aria-label="Illustrazione spazzola termica">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fda4af"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e4e4e7"/></linearGradient>
+        </defs>
+        <g transform="rotate(35 210 210)">
+          <rect x="178" y="40" width="64" height="250" rx="32" fill="url(#g1)"/>
+          <rect x="188" y="55" width="16" height="220" rx="8" fill="rgba(255,255,255,.35)"/>
+          <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9">
+            <path d="M178 90 h-18 M242 90 h18 M178 120 h-20 M242 120 h20 M178 150 h-18 M242 150 h18 M178 180 h-20 M242 180 h20 M178 210 h-18 M242 210 h18 M178 240 h-20 M242 240 h20"/>
+          </g>
+          <rect x="196" y="286" width="28" height="70" rx="10" fill="#3f3f46"/>
+          <rect x="190" y="350" width="40" height="46" rx="14" fill="url(#g2)" stroke="#d4d4d8"/>
+          <circle cx="210" cy="373" r="6" fill="#e11d48"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="logos"><span>Visto su</span><b>TikTok</b><b>#TikTokMadeMeBuyIt</b><b>Emily in Paris S6</b><b>Ulta Beauty</b></div>
+
+  <section>
+    <h2>Perché piace a tutte</h2>
+    <p class="sub">Tre cose che fanno la differenza nella piega di tutti i giorni.</p>
+    <div class="grid3">
+      <div class="feat"><div class="ico">↯</div><h3>Volume immediato</h3><p>Il barile da 1,5" solleva le radici e dà movimento senza effetto cotonato.</p></div>
+      <div class="feat"><div class="ico">✧</div><h3>Meno crespo</h3><p>La tecnologia a ioni negativi chiude la cuticola: capelli più lisci e luminosi.</p></div>
+      <div class="feat"><div class="ico">⏱</div><h3>5 minuti</h3><p>Si scalda in 30 secondi e lavora su capelli asciutti: niente phon, niente attese.</p></div>
+    </div>
+  </section>
+
+  <section id="come">
+    <h2>Come si usa</h2>
+    <p class="sub">Tre passaggi, come nella piega del salone.</p>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Asciuga</h3><p>Lavora solo su capelli completamente asciutti e scegli la temperatura in base al tipo di capello.</p></div>
+      <div class="step"><b>2</b><h3>Arrotola</h3><p>Prendi una ciocca, avvolgila dal basso verso l'alto e scorri verso le punte.</p></div>
+      <div class="step"><b>3</b><h3>Fissa</h3><p>Lascia raffreddare la ciocca qualche secondo: la piega dura tutto il giorno.</p></div>
+    </div>
+  </section>
+
+  <section id="offerta">
+    <div class="offer">
+      <div>
+        <span class="eyebrow" style="background:#3f3f46;color:#fecdd3">Offerta a tempo</span>
+        <h2>Prezzo lancio, solo ora.</h2>
+        <p>Approfitta del prezzo di prova prima che scada il timer: dopo torna a $69,99.</p>
+        <div class="timer" aria-live="polite">
+          <div class="tbox"><b id="hh">05</b><span>ore</span></div>
+          <div class="tbox"><b id="mm">59</b><span>min</span></div>
+          <div class="tbox"><b id="ss">59</b><span>sec</span></div>
+        </div>
+        <p class="timer-note">Il timer riparte a ogni visita: è un'offerta di prova, non una scadenza reale.</p>
+      </div>
+      <div class="pricecard">
+        <span class="save">Risparmi $32,99</span><br>
+        <span class="old">$69,99</span>
+        <div class="now">$37 <small>USD</small></div>
+        <span style="font-size:12.5px;color:#71717a">Codice <b>SPAZZOLA</b> applicato al carrello</span>
+        <a class="btn" href="#" onclick="alert('Pagina demo: nessun ordine verrà elaborato.');return false;">Approfitta dell\'offerta</a>
+        <p class="fine">Pagina di prova · nessun pagamento reale</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="recensioni">
+    <h2>Cosa dicono</h2>
+    <p class="sub">Recensioni di esempio inserite per mostrare il layout della pagina demo.</p>
+    <div class="quotes">
+      <div class="quote"><div class="stars">★★★★★</div><p>“In 5 minuti ho lo stesso blowout che mi faceva la parrucchiera. Non uso più la piastra.”</p><b>Giulia R. – esempio</b></div>
+      <div class="quote"><div class="stars">★★★★★</div><p>“Capelli crespi addio. Scalda in un attimo e non mi brucio le mani grazie al guanto.”</p><b>Martina P. – esempio</b></div>
+      <div class="quote"><div class="stars">★★★★☆</div><p>“Perfetta per il bob, per capelli lunghi meglio prendere il barile grande.”</p><b>Elena S. – esempio</b></div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <h2>Domande frequenti</h2>
+    <details open><summary>Si usa sui capelli bagnati?</summary><p>No, su capelli completamente asciutti. È una spazzola termica, non un phon.</p></details>
+    <details><summary>In quanto si scalda?</summary><p>Circa 30 secondi. Sei livelli da 320 °F a 420 °F per ogni tipo di capello.</p></details>
+    <details><summary>Funziona con la presa italiana?</summary><p>Sì, doppia tensione 100–240V. Scegli la variante con spina EU al checkout.</p></details>
+    <details><summary>Quanto dura la piega?</summary><p>Fino a fine giornata; su capelli spessi o umidi conviene usare il livello più alto e fissare con spray.</p></details>
+  </section>
+</main>
+
+<div class="sticky"><div><b>$37</b> <span style="color:#a1a1aa;text-decoration:line-through;font-size:13px">$69,99</span></div><a class="btn" href="#offerta">Offerta →</a></div>
+
+<footer>
+  <p><b>Pagina demo di prova.</b> Prodotto, prezzi ($37 invece di $69,99), timer, recensioni e disponibilità sono fittizi: nessun ordine verrà elaborato e nessun pagamento è possibile.</p>
+  <p>Progetto Spazzola · <a href="../">torna al progetto</a></p>
+</footer>
+
+<script>
+(function(){
+  var end = Date.now() + (5*3600 + 59*60 + 59) * 1000;
+  var hh = document.getElementById('hh'), mm = document.getElementById('mm'), ss = document.getElementById('ss');
+  function pad(v){ return String(v).padStart(2,'0'); }
+  function tick(){
+    var d = Math.max(0, end - Date.now());
+    var s = Math.floor(d/1000), h = Math.floor(s/3600), m = Math.floor((s%3600)/60), sec = s%60;
+    hh.textContent = pad(h); mm.textContent = pad(m); ss.textContent = pad(sec);
+    if (d <= 0) { end = Date.now() + (5*3600 + 59*60 + 59) * 1000; }
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+</body></html>
